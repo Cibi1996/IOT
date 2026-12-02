@@ -1,0 +1,30 @@
+# HTTPS gateway on the home network.
+# The laptop's Wi-Fi IP comes from LAN_IP in .env.
+{
+	# Caddy's own local certificate authority (no public domain yet).
+	# The Pi trusts it via caddy/motioncam-ca.crt.
+	local_certs
+	skip_install_trust
+	auto_https disable_redirects
+	default_sni {$LAN_IP}
+	admin off
+}
+
+https://{$LAN_IP} {
+	tls internal
+
+	# Only the camera endpoints are reachable from the network for now.
+	# The web app stays on this laptop (http://localhost:5173) until production.
+	handle /api/device/* {
+		reverse_proxy backend:8000
+	}
+	handle {
+		respond 404
+	}
+
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+	log
+}

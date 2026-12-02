@@ -1,0 +1,22 @@
+# Secrets
+.env
+uploader.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Generated per install (export it from Caddy; see README)
+caddy/*.crt

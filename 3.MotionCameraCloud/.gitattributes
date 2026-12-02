@@ -1,0 +1,4 @@
+# Keep Linux line endings: these files run in Docker containers and on the Pi
+* text=auto eol=lf
+*.jpg binary
+*.png binary

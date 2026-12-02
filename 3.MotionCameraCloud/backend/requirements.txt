@@ -1,0 +1,10 @@
+# Pinned versions (resolved on Python 3.12). Upgrade deliberately, then run pip-audit.
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy[asyncio]==2.1.9
+asyncpg==0.32.0
+pydantic-settings==2.16.3
+alembic==1.20.1
+pwdlib[argon2]==0.4.2
+PyJWT==2.15.1
+slowapi==0.1.10

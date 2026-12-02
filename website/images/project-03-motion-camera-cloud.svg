@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" font-family="Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Project 03 architecture</title>
+  <desc id="d">Raspberry Pi camera uploads over HTTPS to Caddy, then the FastAPI backend with PostgreSQL; a signed-in browser uses the React web app for photos, videos and live view.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#38bdf8"/>
+    </marker>
+  </defs>
+  <rect width="700" height="380" rx="14" fill="#0f172a"/>
+
+  <!-- Pi -->
+  <rect x="24" y="40" width="180" height="150" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+  <text x="114" y="68" text-anchor="middle" fill="#f8fafc" font-size="16" font-weight="bold">Raspberry Pi</text>
+  <text x="114" y="88" text-anchor="middle" fill="#94a3b8" font-size="12">Zero 2 W + Camera</text>
+  <text x="114" y="116" text-anchor="middle" fill="#cbd5e1" font-size="12">Motion detection</text>
+  <text x="114" y="136" text-anchor="middle" fill="#cbd5e1" font-size="12">Photo + H.264 video</text>
+  <text x="114" y="156" text-anchor="middle" fill="#cbd5e1" font-size="12">Live frames</text>
+  <text x="114" y="176" text-anchor="middle" fill="#cbd5e1" font-size="12">Auto upload</text>
+
+  <!-- Docker frame -->
+  <rect x="250" y="20" width="430" height="340" rx="12" fill="none" stroke="#334155" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="664" y="44" text-anchor="end" fill="#64748b" font-size="12">Laptop · Docker Compose</text>
+
+  <!-- Caddy -->
+  <rect x="272" y="80" width="120" height="70" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="332" y="110" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="bold">Caddy</text>
+  <text x="332" y="130" text-anchor="middle" fill="#94a3b8" font-size="12">HTTPS gateway</text>
+
+  <!-- Backend -->
+  <rect x="430" y="70" width="140" height="90" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="500" y="102" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="bold">FastAPI</text>
+  <text x="500" y="122" text-anchor="middle" fill="#94a3b8" font-size="12">REST API · Auth</text>
+  <text x="500" y="140" text-anchor="middle" fill="#94a3b8" font-size="12">ffmpeg → MP4</text>
+
+  <!-- DB -->
+  <rect x="595" y="80" width="72" height="70" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+  <text x="631" y="110" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="bold">Postgre</text>
+  <text x="631" y="128" text-anchor="middle" fill="#f8fafc" font-size="13" font-weight="bold">SQL</text>
+
+  <!-- Frontend -->
+  <rect x="400" y="230" width="200" height="100" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="500" y="260" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="bold">React web app</text>
+  <text x="500" y="282" text-anchor="middle" fill="#cbd5e1" font-size="12">Login · Photos · Videos</text>
+  <text x="500" y="300" text-anchor="middle" fill="#cbd5e1" font-size="12">Live · Users (admin)</text>
+
+  <!-- Browser -->
+  <rect x="40" y="250" width="160" height="60" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+  <text x="120" y="276" text-anchor="middle" fill="#f8fafc" font-size="15" font-weight="bold">Browser</text>
+  <text x="120" y="295" text-anchor="middle" fill="#94a3b8" font-size="12">signed-in user</text>
+
+  <!-- Arrows -->
+  <line x1="204" y1="115" x2="268" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+  <text x="226" y="104" text-anchor="middle" fill="#38bdf8" font-size="11">HTTPS</text>
+  <line x1="392" y1="115" x2="426" y2="115" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="570" y1="115" x2="591" y2="115" stroke="#a78bfa" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="500" y1="228" x2="500" y2="164" stroke="#38bdf8" stroke-width="2" marker-end="url(#a)"/>
+  <text x="510" y="200" fill="#38bdf8" font-size="11">/api</text>
+  <line x1="200" y1="280" x2="396" y2="280" stroke="#f59e0b" stroke-width="2" marker-end="url(#a)"/>
+  <text x="298" y="270" text-anchor="middle" fill="#f59e0b" font-size="11">sign in</text>
+</svg>

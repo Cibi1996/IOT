@@ -10,6 +10,7 @@ Each project is built practically, tested, documented, and added to this reposit
 |----|---------|----------|--------|
 | 01 | [LED Blink](https://github.com/Cibi1996/IOT/tree/main/01-led-blink) | Raspberry Pi Zero 2 W | ✅ Completed |
 | 02 | [Motion Capture Camera](https://github.com/Cibi1996/IOT/tree/main/2.MotionCaptureCamera) | Raspberry Pi Zero 2 W + Camera Module | ✅ Completed |
+| 03 | [Motion Camera Cloud](https://github.com/Cibi1996/IOT/tree/main/3.MotionCameraCloud) | Raspberry Pi Zero 2 W + Camera Module, Docker (FastAPI, PostgreSQL, React) | ✅ Completed |
 
 ## Project Documentation
 
